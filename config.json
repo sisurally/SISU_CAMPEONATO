@@ -1,5 +1,5 @@
 {
-  "rally_actual_id": "107062",
+  "rally_actual_id": "107346",
   "rallys": [
     { "num": 1, "id": "104306", "nombre": "Repsol Rally", "placa": "REPSOL RALLY.png", "link": "https://www.rallysimfans.hu/rbr/rally_online.php?centerbox=rally_list_details.php&rally_id=104306", "activo": false },
     { "num": 2, "id": "104641", "nombre": "Martini International Rally", "placa": "MARTINI INTERNATIONAL RALLY.png", "link": "https://www.rallysimfans.hu/rbr/rally_online.php?centerbox=rally_list_details.php&rally_id=104641", "activo": false },
@@ -10,8 +10,8 @@
     { "num": 7, "id": "106156", "nombre": "Castrol Mud & Fog Rally", "placa": "CASTROL MUD & FOG RALLY.png", "link": "https://www.rallysimfans.hu/rbr/rally_online.php?centerbox=rally_list_details.php&rally_id=106156", "activo": false },
     { "num": 8, "id": "106497", "nombre": "HB International Snow Rally", "placa": "HB INTERNATIONAL SNOW RALLY.png", "link": "https://www.rallysimfans.hu/rbr/rally_online.php?centerbox=rally_list_details.php&rally_id=106497", "activo": false },
     { "num": 9, "id": "106739", "nombre": "Total Energies Rally", "placa": "TOTAL ENERGIES RALLY.png", "link": "https://www.rallysimfans.hu/rbr/rally_online.php?centerbox=rally_list_details.php&rally_id=106739", "activo": false },
-    { "num": 10, "id": "107062", "nombre": "Rally Sparco", "placa": "RALLY SPARCO.png", "link": "https://www.rallysimfans.hu/rbr/rally_online.php?centerbox=rally_list_details.php&rally_id=107062", "activo": true },
-    { "num": 11, "id": "", "nombre": "Rally Casino", "placa": "RALLY CASINO.png", "link": "", "activo": false },
+    { "num": 10, "id": "107062", "nombre": "Rally Sparco", "placa": "RALLY SPARCO.png", "link": "https://www.rallysimfans.hu/rbr/rally_online.php?centerbox=rally_list_details.php&rally_id=107062", "activo": false },
+    { "num": 11, "id": "107346", "nombre": "Rally Casino", "placa": "RALLY CASINO.png", "link": "https://www.rallysimfans.hu/rbr/my_rallies.php?centerbox=rally_list_details.php&rally_id=107346", "activo": true },
     { "num": 12, "id": "", "nombre": "Safety Culture Gravel Rally", "placa": "SAFETY CULTURE GRAVEL RALLY.png", "link": "", "activo": false }
   ]
 }
